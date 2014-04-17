@@ -1,0 +1,1 @@
+[Elevator Pitch](https://github.com/JeffStringer/seattle-alerts/wiki/elevator-pitch)
