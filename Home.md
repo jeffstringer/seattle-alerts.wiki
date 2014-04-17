@@ -1,2 +1,2 @@
-* [Elevator Pitch](https://github.com/JeffStringer/seattle-alerts/wiki/elevator-pitch)
-* [User Stories](https://github.com/JeffStringer/seattle-alerts/wiki/user-stories)
+* [Elevator Pitch](https://github.com/JeffStringer/seattle-alerts/wiki/Elevator-Pitch)
+* [User Stories](https://github.com/JeffStringer/seattle-alerts/wiki/User-Stories)
