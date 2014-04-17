@@ -1,5 +1,3 @@
-### **Elevator Pitch:**
-
 For anyone who needs
 to know about police and fire responses in Seattle,
 seattle-alerts.herokuapp.com provides,
