@@ -1,4 +1,4 @@
-**### Elevator Pitch for Seattle Alerts**
+**Elevator Pitch for Seattle Alerts**
 
 For anyone who needs
 to know about police and fire responses in Seattle,
