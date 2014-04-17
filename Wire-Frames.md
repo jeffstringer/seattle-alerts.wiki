@@ -1,1 +1,1 @@
-![](seattle-alerts MAIN.png)
+![users/jeffreyjstringer/downloads/seattle-alerts MAIN.png](seattle-alerts MAIN.png)
