@@ -1,4 +1,4 @@
-Scenario: a person visits the MAIN page:
+### Scenario: a person visits the MAIN page:
 
 Given the visitor sees the main page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	And the visitor will see a brief description of the website in the header section.
@@ -10,13 +10,13 @@ When the visitor hovers the cursor over any of the points on the map
 When the visitor clicks on any of the navbar links, they will be taken to the respective pages.
 
 
-Scenario: a person visits the ABOUT page:
+### Scenario: a person visits the ABOUT page:
 
 Given the visitor visits the about page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	And the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
 
 
-Scenario: a person visits the CONTACT page:
+### Scenario: a person visits the CONTACT page:
 
 Given the visitor visits the contact page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	And will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
@@ -25,7 +25,7 @@ Given the visitor visits the contact page, they will see a navbar with links to 
 When the user clicks on any link on the navbar takes the visitor the respective page.
 
 
-Scenario: a person visits the SIGN UP page:
+### Scenario: a person visits the SIGN UP page:__
 
 Given the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	And they will see a statement.  “By subscribing, you may choose to stay informed about 			incidents at your chosen address.”
@@ -47,7 +47,7 @@ When the subscriber clicks on the button and unsuccessfully subscribes,
 When the user clicks on any link on the navbar takes the visitor the respective page.
 
 
- Scenario: a person visits the SIGN IN page:
+### Scenario: a person visits the SIGN IN page:
 
 Given the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	And they will see 2 text fields labelled username and password.
