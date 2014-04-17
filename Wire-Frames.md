@@ -1,1 +1,1 @@
-![users/jeffreyJStringer/downloads/seattle-alerts MAIN.png](seattle-alerts MAIN.png)
+![/jeffreyJStringer/downloads/seattle-alerts MAIN.png](seattle-alerts MAIN.png)
