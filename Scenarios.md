@@ -58,8 +58,8 @@ _**When**_ the user clicks on any link on the navbar takes the visitor the respe
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 _**And**_ they will see 2 text fields labelled username and password.
-When the subscriber successfully logs in,
-	_**Then**_ the subscriber will see their information displayed,:
+* _**When**_ the subscriber successfully logs in,
+_**Then**_ the subscriber will see their information displayed,:
 		username,
 		email address, cell number, address [street (2 lines), city, state and zip 				code],
 		notification preferences: fire/crime, distance from home, etc.
