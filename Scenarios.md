@@ -27,7 +27,7 @@ _**Given**_ the visitor visits the contact page, they will see a navbar with lin
 <br><br>_**And**_ will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
 <br>_**And**_ will see a form which has text fields for name, email and question/comment/				suggestion.
 <br>_**And**_ will see source of police/fire data in the footer section.
-<br>_**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
+<br><br>_**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
 
 ***
 
