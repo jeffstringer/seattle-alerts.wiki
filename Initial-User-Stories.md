@@ -1,7 +1,8 @@
 _As a visitor,_
 
-in order to see crime / fire data in Seattle,
-I want view points on a map on the index page where incidents have occurred within the past week and be able to distinguish between crime/fire calls.
+* in order to see crime / fire data in Seattle,
+* I want view points on a map on the index page where incidents have occurred within the past week 
+* and be able to distinguish between crime/fire calls.
 
 _As a visitor,_
 
