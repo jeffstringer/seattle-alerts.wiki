@@ -3,5 +3,5 @@ _For anyone who needs,_
 seattle-alerts provides,
 <br>data a resident will need to stay informed.</br>
 
-_Unlike competitor apps, _
+_Unlike competitor apps,_
 <br>seattle-alerts will alert a subscriber by email if incident occurs near home or other address.</br>
