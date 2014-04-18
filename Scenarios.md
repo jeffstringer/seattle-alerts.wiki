@@ -1,4 +1,4 @@
-### Scenario: a person visits the MAIN page
+### A user visits the MAIN page
 
 _**Given**_ the visitor sees the main page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages:
 * _**And**_ the visitor will see a brief description of the website in the header section.
@@ -12,13 +12,13 @@ _**Then**_ the site responds by providing a “box” of data above the icon wit
 _**When**_ the visitor clicks on any of the navbar links, they will be taken to the respective pages.
 
 
-### Scenario: a person visits the ABOUT page
+### A user visits the ABOUT page
 
 _**Given**_ the visitor visits the about page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	_**And**_ the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
 
 
-### Scenario: a person visits the CONTACT page
+### A user visits the CONTACT page
 
 _**Given**_ the visitor visits the contact page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	_**And**_ will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
@@ -27,7 +27,7 @@ _**Given**_ the visitor visits the contact page, they will see a navbar with lin
 When the user clicks on any link on the navbar takes the visitor the respective page.
 
 
-### Scenario: a person visits the SIGN UP page
+### A user visits the SIGN UP page
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	_**And**_ they will see a statement.  “By subscribing, you may choose to stay informed about 			incidents at your chosen address.”
@@ -49,7 +49,7 @@ _**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
 _**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
 
 
-### Scenario: a person visits the SIGN IN page
+### A subscriber visits the SIGN IN page
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	_**And**_ they will see 2 text fields labelled username and password.
