@@ -1,4 +1,5 @@
-* For anyone who needs* to know about police and fire responses in Seattle,
+* For anyone who needs
+* to know about police and fire responses in Seattle,
 * seattle-alerts provides,
 * data a resident will need to stay informed.
 
