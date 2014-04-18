@@ -1,7 +1,7 @@
 For anyone who needs
-  to know about police and fire responses in Seattle,
-  seattle-alerts provides,
-  data a resident will need to stay informed.
+to know about police and fire responses in Seattle,
+seattle-alerts provides,
+data a resident will need to stay informed.
 
 Unlike competitor apps, 
 seattle-alerts will alert a subscriber by email if incident occurs near home or other address.
