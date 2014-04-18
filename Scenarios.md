@@ -1,3 +1,4 @@
+***
 ### A user visits the MAIN page
 
 _**Given**_ the visitor sees the main page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages:
