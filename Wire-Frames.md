@@ -8,6 +8,6 @@ About Page
 
 Contact Page
 
-![Contact Page](https://raw.githubusercontent.com/wiki/JeffStringer/seattle-alerts/seattle-alerts-CONTACT.jpg)
+![Contact Page](https://raw.githubusercontent.com/wiki/JeffStringer/seattle-alerts/seattle-alerts-CONTACT.jpeg)
 
 ![Main Page](https://raw.githubusercontent.com/wiki/JeffStringer/seattle-alerts/seattle-alerts-MAIN.png)
