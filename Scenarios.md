@@ -34,15 +34,14 @@ _**Given**_ the visitor visits the contact page, they will see a navbar with lin
 ### A user visits the SIGN UP page
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-<br>_**And**_ they will see a statement.  “By subscribing, you may choose to stay informed about 			incidents at your chosen address.”
+<br><br>_**And**_ they will see a statement.  “By subscribing, you may choose to stay informed about 			incidents at your chosen address.”
 <br>_**And**_ they will see text fields labelled first name, last name, username and password, 			password, password confirmation, email address, cell number, address [street (2 			lines), city, state and zip code] AND submit button.
 <br>_**And**_ they will see radio button with the choice of incidents within 1, 2, or 5 miles of 			address.
 <br>_**And**_ they will see “radio buttons” for their choice of fire, all police, assault, missing 			persons, theft, etc. 
-* When subscriber clicks on the submit button and successfully subscribes,
-	_**Then**_ the site responds by displaying message, “Thank you for subscribing!  You will be 			informed according to your selections.  If you would like to change your request for information, log in again and make necessary changes.”
-
-_**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
-	_**Then**_ the site responds by displaying appropriate message such as
+<br><br>_**When**_ subscriber clicks on the submit button and successfully subscribes,
+<br>_**Then**_ the site responds by displaying message, “Thank you for subscribing!  You will be 			informed according to your selections.  If you would like to change your request for information, log in again and make necessary changes.”
+<br>_**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
+<br>_**Then**_ the site responds by displaying appropriate message such as
 		name can’t be blank,
 		passwords can’t be blank,
 		password and password confirmation don’t match,
@@ -50,27 +49,27 @@ _**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
 		distance missing.
 		address missing. 
 	
-_**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
+<br>_**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
 
 ***
 
 ### A subscriber visits the SIGN IN page
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-_**And**_ they will see 2 text fields labelled username and password.
-* _**When**_ the subscriber successfully logs in,
-_**Then**_ the subscriber will see their information displayed,:
+<br><br>_**And**_ they will see 2 text fields labelled username and password.
+<br>_**When**_ the subscriber successfully logs in,
+<br>_**Then**_ the subscriber will see their information displayed,:
 		username,
 		email address, cell number, address [street (2 lines), city, state and zip 				code],
 		notification preferences: fire/crime, distance from home, etc.
 		EDIT BUTTON.
-	_**When**_ the subscriber clicks on the edit button,
+<br>_**When**_ the subscriber clicks on the edit button,
 		the form sign-in form will reappear and be populated with information subscriber 			entered
 		AND SUBMIT BUTTON.
-		_**When**_ the subscriber clicks submit and successfully updates, 
-		_**Then**_ the site responds by displaying message, “Your information has 				been updated!”
-		_**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
-	_**Then**_ the site responds by displaying appropriate message such as
+<br>_**When**_ the subscriber clicks submit and successfully updates, 
+<br>_**Then**_ the site responds by displaying message, “Your information has been updated!”
+<br>_**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
+<br>_**Then**_ the site responds by displaying appropriate message such as
 		name can’t be blank,
 		passwords can’t be blank,
 		password and password confirmation don’t match,
