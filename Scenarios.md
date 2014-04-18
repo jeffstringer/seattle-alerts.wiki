@@ -27,18 +27,18 @@ _**Given**_ the visitor visits the contact page, they will see a navbar with lin
 * _**And**_ will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
 * _**And**_ will see a form which has text fields for name, email and question/comment/				suggestion.
 * _**And**_ will see source of police/fire data in the footer section.
-* * _**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
+* _**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
 
 ***
 
 ### A user visits the SIGN UP page
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-	_**And**_ they will see a statement.  “By subscribing, you may choose to stay informed about 			incidents at your chosen address.”
-	_**And**_ they will see text fields labelled first name, last name, username and password, 			password, password confirmation, email address, cell number, address [street (2 			lines), city, state and zip code] AND submit button.
-	_**And**_ they will see radio button with the choice of incidents within 1, 2, or 5 miles of 			address.
-	_**And**_ they will see “radio buttons” for their choice of fire, all police, assault, missing 			persons, theft, etc. 
-When subscriber clicks on the submit button and successfully subscribes,
+* _**And**_ they will see a statement.  “By subscribing, you may choose to stay informed about 			incidents at your chosen address.”
+* _**And**_ they will see text fields labelled first name, last name, username and password, 			password, password confirmation, email address, cell number, address [street (2 			lines), city, state and zip code] AND submit button.
+* _**And**_ they will see radio button with the choice of incidents within 1, 2, or 5 miles of 			address.
+* _**And**_ they will see “radio buttons” for their choice of fire, all police, assault, missing 			persons, theft, etc. 
+* When subscriber clicks on the submit button and successfully subscribes,
 	_**Then**_ the site responds by displaying message, “Thank you for subscribing!  You will be 			informed according to your selections.  If you would like to change your request for information, log in again and make necessary changes.”
 
 _**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
@@ -57,7 +57,7 @@ _**When**_ the user clicks on any link on the navbar takes the visitor the respe
 ### A subscriber visits the SIGN IN page
 
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-	_**And**_ they will see 2 text fields labelled username and password.
+_**And**_ they will see 2 text fields labelled username and password.
 When the subscriber successfully logs in,
 	_**Then**_ the subscriber will see their information displayed,:
 		username,
