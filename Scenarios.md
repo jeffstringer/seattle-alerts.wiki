@@ -9,8 +9,8 @@ _**Given**_ the visitor sees the main page, they will see a navbar with links to
 <br>_**And**_ the visitor will see source of police/fire data in the footer section.
 
 _**When**_ the visitor hovers the cursor over any of the points on the map
-_**Then**_ the site responds by providing a “box” of data above the icon with the address, brief description, and time/date of incident.
-_**When**_ the visitor clicks on any of the navbar links, they will be taken to the respective pages.
+<br>_**Then**_ the site responds by providing a “box” of data above the icon with the address, brief description, and time/date of incident.
+<br>_**When**_ the visitor clicks on any of the navbar links, they will be taken to the respective pages.
 
 ***
 
