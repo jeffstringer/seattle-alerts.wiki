@@ -3,5 +3,5 @@ to know about police and fire responses in Seattle,
 seattle-alerts.herokuapp.com provides,
 data a resident will need to stay informed.
 
-Unlike http://web6.seattle.gov/mnm/incidentresponse.aspx, 
-seattle-alerts.herokuapp.com will alert a subscriber by email if incident occurs near home or other address.
+Unlike competitor apps, 
+seattle-alerts will alert a subscriber by email if incident occurs near home or other address.
