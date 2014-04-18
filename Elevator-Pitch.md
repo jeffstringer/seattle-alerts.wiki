@@ -1,6 +1,6 @@
 For anyone who needs
 to know about police and fire responses in Seattle,
-seattle-alerts.herokuapp.com provides,
+seattle-alerts provides,
 data a resident will need to stay informed.
 
 Unlike competitor apps, 
