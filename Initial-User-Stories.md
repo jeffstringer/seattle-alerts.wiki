@@ -1,4 +1,4 @@
-_As a visitor_
+**_As a visitor_**
 
 in order to see crime / fire data in Seattle,
 <br>I want view points on a map on the index page where incidents have occurred within the past week
