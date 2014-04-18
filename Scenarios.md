@@ -17,7 +17,7 @@ _**When**_ the visitor hovers the cursor over any of the points on the map
 ### A user visits the ABOUT page
 
 _**Given**_ the visitor visits the about page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-<br>_**And**_ the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
+<br><br>_**And**_ the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
 
 ***
 
