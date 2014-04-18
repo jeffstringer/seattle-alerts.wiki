@@ -1,13 +1,13 @@
 _As a visitor_
 
 in order to see crime / fire data in Seattle,
-<br>I want view points on a map on the index page where incidents have occurred within the past week<br>
-and be able to distinguish between crime/fire calls.
+<br>I want view points on a map on the index page where incidents have occurred within the past week
+<br>and be able to distinguish between crime/fire calls.
 
 _As a visitor_
 
 in order to find out details about incidents,
-<br>I want to be able to “hover” over the point on a map</br>
+<br>I want to be able to “hover” over the point on a map
 and get detailed information about the incidents.		
 
 _As a visitor_
