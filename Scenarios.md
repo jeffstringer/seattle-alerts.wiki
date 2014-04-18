@@ -1,12 +1,16 @@
 ### Scenario: a person visits the MAIN page:
 
 _**Given**_ the visitor sees the main page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
+
   _**And**_ the visitor will see a brief description of the website in the header section.
   _**And**_ the visitor will see various points on a google map of Seattle which represent police/			fire responses within the last week.
+
 _**And**_ the visitor will see the most recent tweets from @SeattlePD and @SeattleFire.
 _**And**_ the visitor will see source of police/fire data in the footer section.
+
 _**When**_ the visitor hovers the cursor over any of the points on the map
 _**Then**_ the site responds by providing a “box” of data above the icon with the address, brief description, and time/date of incident.
+
 _**When**_ the visitor clicks on any of the navbar links, they will be taken to the respective pages.
 
 
