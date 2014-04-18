@@ -17,16 +17,16 @@ _**When**_ the visitor clicks on any of the navbar links, they will be taken to 
 ### A user visits the ABOUT page
 
 _**Given**_ the visitor visits the about page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-	_**And**_ the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
+* _**And**_ the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
 
 ***
 
 ### A user visits the CONTACT page
 
 _**Given**_ the visitor visits the contact page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
-	_**And**_ will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
-	_**And**_ will see a form which has text fields for name, email and question/comment/				suggestion.
-	_**And**_ will see source of police/fire data in the footer section.
+* _**And**_ will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
+*_**And**_ will see a form which has text fields for name, email and question/comment/				suggestion.
+*_**And**_ will see source of police/fire data in the footer section.
 When the user clicks on any link on the navbar takes the visitor the respective page.
 
 ***
