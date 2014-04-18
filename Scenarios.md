@@ -12,6 +12,7 @@ _**When**_ the visitor hovers the cursor over any of the points on the map
 _**Then**_ the site responds by providing a “box” of data above the icon with the address, brief description, and time/date of incident.
 _**When**_ the visitor clicks on any of the navbar links, they will be taken to the respective pages.
 
+***
 
 ### A user visits the ABOUT page
 
