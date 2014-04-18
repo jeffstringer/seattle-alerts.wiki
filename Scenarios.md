@@ -25,8 +25,8 @@ _**Given**_ the visitor visits the about page, they will see a navbar with links
 
 _**Given**_ the visitor visits the contact page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 * _**And**_ will see a sentence stating, “Have a question, comment or suggestion? Contact us!” 
-*_**And**_ will see a form which has text fields for name, email and question/comment/				suggestion.
-*_**And**_ will see source of police/fire data in the footer section.
+* _**And**_ will see a form which has text fields for name, email and question/comment/				suggestion.
+* _**And**_ will see source of police/fire data in the footer section.
 When the user clicks on any link on the navbar takes the visitor the respective page.
 
 ***
