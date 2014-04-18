@@ -19,6 +19,7 @@ _**When**_ the visitor clicks on any of the navbar links, they will be taken to 
 _**Given**_ the visitor visits the about page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 	_**And**_ the visitor will view a paragraph providing more detailed information about the 			source of the data, the purpose of the site and more about the features.
 
+***
 
 ### A user visits the CONTACT page
 
@@ -28,6 +29,7 @@ _**Given**_ the visitor visits the contact page, they will see a navbar with lin
 	_**And**_ will see source of police/fire data in the footer section.
 When the user clicks on any link on the navbar takes the visitor the respective page.
 
+***
 
 ### A user visits the SIGN UP page
 
@@ -50,6 +52,7 @@ _**When**_ the subscriber clicks on the button and unsuccessfully subscribes,
 	
 _**When**_ the user clicks on any link on the navbar takes the visitor the respective page.
 
+***
 
 ### A subscriber visits the SIGN IN page
 
