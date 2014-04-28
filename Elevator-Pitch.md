@@ -1,5 +1,5 @@
 _For anyone who needs,_
-<br>to know about police and fire responses in Seattle
+<br>to know about police and fire responses in Seattle,
 seattle-alerts provides data 
 <br>a resident will need to stay informed.</br>
 
