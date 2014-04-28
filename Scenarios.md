@@ -58,7 +58,7 @@ _**Given**_ the visitor visits the sign in page, they will see a navbar with lin
 _**Given**_ the visitor visits the sign in page, they will see a navbar with links to “Main”, “About”, “Contact”, “Sign Up”, “Sign In” pages.
 <br><br>_**And**_ they will see 2 text fields labelled username and password.
 <br><br>_**When**_ the subscriber successfully logs in,
-<br>_**Then**_ the subscriber will see their information displayed including username, email address, cell number, address (including street, city, state and zip code),notification preferences: fire/crime, and distance from home.
+<br>_**Then**_ the subscriber will see their information displayed including username, email address, cell number, address (street, city, state and zip code) and notification preferences (fire/crime, and distance from home).
 <br>_**When**_ the subscriber clicks on the edit button, the form sign-in form will reappear and be populated with information subscriber entered.
 <br>_**When**_ the subscriber clicks submit and successfully updates, 
 <br>_**Then**_ the site responds by displaying message, “Your information has been updated!”
