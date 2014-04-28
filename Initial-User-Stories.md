@@ -6,7 +6,7 @@ in order to see crime / fire data in Seattle,
 
 ### _As a visitor_
 
-in order to find out details about incidents,
+in order to view details about incidents,
 <br>I want to be able to “hover” over the point on a map
 <br>and get detailed information about the incidents.		
 
