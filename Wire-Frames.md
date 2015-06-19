@@ -1,3 +1,5 @@
+_I developed the following wireframes prior to developing the app which proved to be quite useful._
+
 Main Page
 
 ![Main Page](https://raw.githubusercontent.com/wiki/JeffStringer/seattle-alerts/seattle-alerts-MAIN.png)
