@@ -1,4 +1,4 @@
-_I developed the following wireframes prior to developing the app:_
+_I developed the following wireframes prior to developing the app. Changes were made along the way, including the removal of the contact page, model and controller:_
 
 Main Page
 
