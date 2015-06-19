@@ -1,4 +1,4 @@
-_I developed the following wireframes prior to developing the app which proved to be quite useful._
+_I developed the following wireframes prior to developing the app._
 
 Main Page
 
